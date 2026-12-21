@@ -1,8 +1,8 @@
 # herrcht-docs
 
-Centralized documentation repository for the **Herrcht** open-source ecosystem[cite: 2].
+Centralized documentation repository for the **Herrcht** open-source ecosystem.
 
-> **Status:** Early staging — currently empty. Wiki pages, architecture notes, and documentation moved out of other repositories will be collected here first, then reorganized into a structured documentation portal[cite: 2].
+> **Status:** Early staging — currently empty. Wiki pages, architecture notes, and documentation moved out of other repositories will be collected here first, then reorganized into a structured documentation portal.
 
 ## Planned Scope
 
