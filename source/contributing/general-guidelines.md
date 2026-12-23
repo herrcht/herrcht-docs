@@ -60,4 +60,4 @@ All Pull Requests are reviewed before being merged into `develop`. A Pull Reques
 
 ## License
 
-By contributing to any Herrcht repository, you agree that your contributions will be licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** (unless explicitly stated otherwise in a specific repository's `LICENSE` file)[cite: 1].
+By contributing to any Herrcht repository, you agree that your contributions will be licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)** (unless explicitly stated otherwise in a specific repository's `LICENSE` file)

@@ -1,0 +1,27 @@
+name: External Link Exception Request
+description: Request approval to add a link outside the Herrcht ecosystem.
+labels: ["documentation", "security-review"]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Proposed URL
+      placeholder: https://example.org/resource
+    validations:
+      required: true
+
+  - type: input
+    id: target-page
+    attributes:
+      label: Documentation Page
+      placeholder: e.g., source/server/reverse-proxy.md
+    validations:
+      required: true
+
+  - type: textarea
+    id: justification
+    attributes:
+      label: Justification
+      description: Explain why this external link is necessary and cannot be documented internally.
+    validations:
+      required: true

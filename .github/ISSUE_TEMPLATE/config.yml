@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Central Discussions
+    url: https://github.com/herrcht/herrcht-launcher-web/discussions
+    about: Ask questions or discuss roadmap/documentation proposals.

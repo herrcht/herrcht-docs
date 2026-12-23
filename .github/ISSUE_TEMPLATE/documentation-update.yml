@@ -1,0 +1,25 @@
+name: Documentation Update / Fix
+description: Report outdated, missing, or incorrect documentation.
+labels: ["documentation"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Affected Page or Path
+      placeholder: e.g., source/server/docker-deployment.md
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What needs to be updated?
+      description: Describe the inaccuracy, typo, or missing section.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Change (optional)
+      description: Paste suggested wording or context if available.
