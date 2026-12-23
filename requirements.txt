@@ -1,6 +1,6 @@
 myst-parser==5.2.1
+Sphinx==9.2.0
 pydata-sphinx-theme==0.25.0
-Sphinx==9.1.1
 sphinx-basic-ng==1.0.0b2
 sphinx-book-theme==1.4.0
 sphinxcontrib-applehelp==2.0.0
